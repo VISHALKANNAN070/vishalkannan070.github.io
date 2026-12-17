@@ -28,8 +28,8 @@
                 "knowsAbout": [
                     "HTML",
                     "CSS",
-                    "TailwindCSS"
-                    "Javascript",
+                    "TailwindCSS",
+                    "JavaScript",
                     "MERN stack",
                     "PERN stack",
                     "MongoDB",
@@ -38,56 +38,159 @@
                     "React",
                     "Node.js"
                 ],
-                "sameAs": ["https://github.com/VISHALKANNAN070"]
+                "sameAs": ["https://github.com/vishalkannan-alt"]
             }
         </script>
         <meta name="google-site-verification" content="CWPrUcwQRG4Bxdn7MWRWp5wgNPZy0uHUe0a4qM0mkU4" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+        <style>
+            :root {
+                --bg: #1a1b1c;
+                --text: #ececec;
+                --mark-bg: #415344;
+                --mark-text: #ffffff;
+                --btn-bg: #415344;
+                --btn-text: #ffffff;
+                --focus: #ffffff;
+            }
+
+            @media (prefers-color-scheme: light) {
+                :root {
+                    --bg: #faf9f6;
+                    --text: #1d1d1b;
+                    --mark-bg: #415344;
+                    --mark-text: #ffffff;
+                    --btn-bg: #415344;
+                    --btn-text: #ffffff;
+                    --focus: #000000;
+                }
+            }
+
+            * {
+                box-sizing: border-box;
+            }
+
+            html,
+            body {
+                margin: 0;
+                min-height: 100%;
+                background: var(--bg);
+                color: var(--text);
+            }
+
+            body {
+                font-family: "Geist Mono", ui-monospace, "JetBrains Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+                font-size: clamp(1rem, 0.85rem + 0.9vw, 1.5rem);
+                line-height: 1.6;
+                letter-spacing: 0.01em;
+                padding: clamp(1rem, 2.5vw, 2.5rem);
+            }
+
+            main {
+                min-height: calc(100vh - 2 * clamp(1rem, 2.5vw, 2.5rem));
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                gap: 3rem;
+                max-width: 62rem;
+            }
+
+            h1,
+            p {
+                margin: 0 0 1.1em;
+                font-size: inherit;
+                font-weight: 400;
+            }
+
+            mark,
+            mark a {
+                background: var(--mark-bg);
+                color: var(--mark-text);
+                padding: 0 0.3em;
+                text-decoration: none;
+                -webkit-box-decoration-break: clone;
+                box-decoration-break: clone;
+            }
+
+            mark a {
+                padding: 0;
+            }
+
+            mark:has(a:hover),
+            mark:has(a:focus-visible) {
+                filter: brightness(1.25);
+            }
+
+            mark small {
+                font-size: 0.8em;
+                opacity: 0.85;
+            }
+
+            nav ul {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: flex-start;
+                gap: 0.9rem;
+            }
+
+            nav a {
+                display: inline-block;
+                background: var(--btn-bg);
+                color: var(--btn-text);
+                text-decoration: none;
+                padding: 0.45em 0.8em;
+            }
+
+            nav a:hover {
+                filter: brightness(1.12);
+            }
+
+            a:focus-visible {
+                outline: 2px solid var(--focus);
+                outline-offset: 3px;
+            }
+
+            ::selection {
+                background: var(--btn-bg);
+                color: var(--btn-text);
+            }
+
+            @media (max-width: 600px) {
+                nav ul {
+                    justify-content: flex-start;
+                }
+            }
+        </style>
     </head>
-    <body style="padding: 1rem">
+    <body>
         <main>
             <header>
-                <h2>Vishal Kannan</h2>
-                <p style="max-width: 700px">
-                    I'm a Full-Stack Developer with experience in building web applications using MERN and PERN stacks. I'm always
-                    looking to improve my skills by working on new projects and exploring different approaches.
+                <h1>Hi! I’m <mark>Vishal Kannan</mark> — a full-stack developer.</h1>
+                <p>
+                    I build real-world web applications with the <mark>MERN</mark> and <mark>PERN</mark> stacks, and I’m interested in
+                    <mark>web design</mark>. I’m always looking to improve by building new things and trying different approaches.
+                </p>
+                <p>
+                    Some of my projects:
+                    <mark><a href="https://github.com/vishalkannan-alt/Neptune" target="_blank" rel="noopener">Neptune</a></mark>,
+                    <mark><a href="https://github.com/vishalkannan-alt/SyncSpace" target="_blank" rel="noopener">SyncSpace</a></mark>
+                    and
+                    <mark><a href="https://github.com/vishalkannan-alt/NotesApp" target="_blank" rel="noopener">NotesApp</a></mark>.
+                    <mark>GroupStudy</mark> is still in development, so it’s private for now. <br> Feel free to get in touch.
                 </p>
             </header>
 
-            <h3>Projects</h3>
-            <section aria-label="Projects">
-                <ul>
-                    <li>
-                        <a href="https://github.com/VISHALKANNAN070/Neptune" target="_blank" rel="noopener" style="color: #000"
-                            >Neptune ↗</a
-                        >
-                    </li>
-                    <li>
-                        <a href="https://github.com/VISHALKANNAN070/SyncSpace" target="_blank" rel="noopener" style="color: #000"
-                            >SyncSpace ↗</a
-                        >
-                    </li>
-                    <li>
-                        <a href="https://github.com/VISHALKANNAN070/NotesApp" target="_blank" rel="noopener" style="color: #000"
-                            >NotesApp ↗</a
-                        >
-                    </li>
-                    <li>
-                        GroupStudy
-                        <small>(currently private while in development)</small>
-                    </li>
-                </ul>
-            </section>
-            <h3>Contact</h3>
             <nav aria-label="Contact and profiles">
                 <ul>
-                    <li>
-                        <a href="https://github.com/VISHALKANNAN070" target="_blank" rel="noopener" style="color: #000"
-                            >github.com/VISHALKANNAN070</a
-                        >
-                    </li>
-                    <li>
-                        <a href="mailto:vishalkannan707@gmail.com" style="color: #000">vishalkannan707@gmail.com</a>
-                    </li>
+                    <li><a href="mailto:vishalkannan707@gmail.com">vishalkannan707@gmail.com</a></li>
+                    <li><a href="https://github.com/vishalkannan-alt" target="_blank" rel="noopener">github</a></li>
                 </ul>
             </nav>
         </main>
